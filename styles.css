@@ -13,8 +13,9 @@ nav {
 }
 
 .nav__container {
-  width: 100px;
+  width: 100%;
   max-width: 1200px;
+  padding: 0 24px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -23,7 +24,6 @@ nav {
 
 .logo {
   width: 160px;
-  display: flex;
 }
 
 ul {
@@ -32,5 +32,33 @@ ul {
 
 li {
   list-style: none;
-  
+}
+
+.nav__link {
+  margin-left: 16px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #7342d6;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.nav__link:hover {
+  text-decoration: underline;
+}
+
+.nav__link--primary {
+  border: 2px solid #7342d6;
+  border-radius: 4px;
+  font-size: 20px;
+  color: #7342d6;
+  font-weight: bold;
+  padding: 8px;
+  text-decoration: none;
+  margin: 16px;
+}
+
+
+.nav__link--primary:hover {
+  text-decoration: none;
 }
