@@ -23,8 +23,7 @@ nav {
 
 .logo {
   width: 160px;
-  
-  
+  display: flex;
 }
 
 ul {
