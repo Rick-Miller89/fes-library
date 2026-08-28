@@ -146,14 +146,53 @@ button:active {
   margin-bottom: 0 auto;
 }
 
+
 /* 
 
 HIGHLIGHTS 
 
 */
 
+#highlights {
+  position: relative;
+  max-width: 100vh;
+}
+
+#highlights:after,
+#highlights:before {
+  background: url('assets e-commerce/E-commerce Resources/assets/wave.svg');
+  content: "";
+  position: absolute;
+  width: 101vw;
+  height: 12vw;
+  left: 0;
+  z-index: 1;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transform: translateY(-100%);
+}
+
+#highlights:before {
+  transform: translateY(-100%);
+  top: 1px;
+}
+
+#highlights:after {
+  transform: translateY(100%) rotate(180deg);
+  bottom: 1px;
+}
+
+
 .highlight__wrapper {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.header__img--wrapper {
+  padding: 24px;
+  z-index: 2;
 }
 
 .highlight {
@@ -188,6 +227,7 @@ HIGHLIGHTS
   margin-bottom: 16px;
   text-align: center;
 }
+
 
 /* 
 
