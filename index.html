@@ -6,17 +6,34 @@
   <title>Library</title>
   <link rel="stylesheet" href="styles.css">
   <script src="https://kit.fontawesome.com/0814521701.js" crossorigin="anonymous"></script>
+  <script src="index.js"></script>
 </head>
 <body>
   <section id="landing">
     <nav>
       <div class="nav__container">
-      <img src="./assets e-commerce/E-commerce Resources/assets/Library.svg" alt="Library Logo" class="logo">
+      <img src="./assets-ecommerce/ecommerce-resources/assets/Library.svg" alt="Library Logo" class="logo">
       <ul class="nav__links">
         <li><a href="#" class="nav__link">Home</a></li>
         <li><a href="#" class="nav__link">About</a></li>
         <li><a href="#" class="nav__link--primary">Books</a></li>
       </ul>
+    
+    <button class="btn__menu" onclick="openMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="menu__backdrop">
+      <button class="btn__menu btn__menu--close" onclick="closeMenu()"></button>
+      <i class="fas fa-times"></i>
+      <ul class="menu__links">
+        <li class="menu__list"><a href="#" class="menu__link">Home</a>
+        </li>
+        <li class="menu__list"><a href="#features" class="menu__link">Books</a>
+        </li>
+        <li class="menu__list"><a href="#" class="menu__link no-cursor">Contacts</a>
+        </li>
+      </ul>
+    </div>
     </div>
     </nav>
     <header>
@@ -28,7 +45,7 @@
         </div>
         
           <figure class="header__img--wrapper">
-          <img src="./assets e-commerce/E-commerce Resources/assets/Undraw_Books.svg" alt="Book Picture">
+          <img src="./assets-ecommerce/ecommerce-resources/assets/Undraw_Books.svg" alt="Book Picture">
         </figure>
       </div>
       
@@ -90,7 +107,7 @@
           <div class="books">
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/crack the coding interview.png" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/crack-the-coding-interview.png" alt="">
               </figure>
               <div class="book__title">
                 Crack the Coding Interview
@@ -108,7 +125,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/atomic habits.jpg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/atomic-habits.jpg" alt="">
               </figure>
               <div class="book__title">
                 Atomic Habits
@@ -126,7 +143,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/david goggins.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/david-goggins.jpeg" alt="">
               </figure>
               <div class="book__title">
                 Can't Hurt Me
@@ -144,7 +161,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/deep work.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/deep-work.jpeg" alt="">
               </figure>
               <div class="book__title">
                 Deep Work
@@ -169,12 +186,12 @@
       <div class="container">
         <div class="row">
           <h2 class="section__title">
-            Featured <span class="purple">Books</span>
+            Latest <span class="purple">Books</span>
           </h2>
           <div class="books">
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/book-1.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/book-1.jpeg" alt="">
               </figure>
               <div class="book__title">
                 The 10X Rule
@@ -192,7 +209,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/book-2.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/book-2.jpeg" alt="">
               </figure>
               <div class="book__title">
                 Be Obsessed Or Be Average
@@ -210,7 +227,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/book-3.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/book-3.jpeg" alt="">
               </figure>
               <div class="book__title">
                 Rich Dad Poor Dad
@@ -228,7 +245,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/book-4.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/book-4.jpeg" alt="">
               </figure>
               <div class="book__title">
                 Cashflow Quadrant
@@ -246,7 +263,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/book-5.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/book-5.jpeg" alt="">
               </figure>
               <div class="book__title">
                 48 Laws of Power
@@ -264,7 +281,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/book-6.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/book-6.jpeg" alt="">
               </figure>
               <div class="book__title">
                 The 5 Second Rule
@@ -282,7 +299,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/book-7.jpg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/book-7.jpg" alt="">
               </figure>
               <div class="book__title">
                 Your Next Five Moves
@@ -300,7 +317,7 @@
             </div>
             <div class="book">
               <figure class="book__img--wrapper">
-                <img class="book__img" src="./assets e-commerce/E-commerce Resources/assets/book-8.jpeg" alt="">
+                <img class="book__img" src="./assets-ecommerce/ecommerce-resources/assets/book-8.jpeg" alt="">
               </figure>
               <div class="book__title">
                 Mastery
@@ -338,7 +355,7 @@
       <div class="row row__column">
         <a href="#">
           <figure class="footer__logo">
-            <img src="./assets e-commerce/E-commerce Resources/assets/Library.svg" class="footer__logo--img" alt="">
+            <img src="./assets-ecommerce/ecommerce-resources/assets/Library.svg" class="footer__logo--img" alt="">
           </figure>
         </a>
         <div class="footer__list">
