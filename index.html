@@ -23,14 +23,15 @@
       <i class="fas fa-bars"></i>
     </button>
     <div class="menu__backdrop">
-      <button class="btn__menu btn__menu--close" onclick="closeMenu()"></button>
+      <button class="btn__menu btn__menu--close" onclick="closeMenu()">
       <i class="fas fa-times"></i>
+      </button>
       <ul class="menu__links">
-        <li class="menu__list"><a href="#" class="menu__link">Home</a>
+        <li class="menu__list"><a href="#" class="menu__link" "closeMenu()">Home</a>
         </li>
-        <li class="menu__list"><a href="#features" class="menu__link">Books</a>
+        <li class="menu__list"><a href="#features" class="menu__link" "closeMenu()">Books</a>
         </li>
-        <li class="menu__list"><a href="#" class="menu__link no-cursor">Contacts</a>
+        <li class="menu__list"><a href="#" class="menu__link no-cursor" "closeMenu()">Contacts</a>
         </li>
       </ul>
     </div>
@@ -41,7 +42,7 @@
         <div class="header__description">
           <h1>America's most awarded online library platfrom</h1>
           <h2>Find your dream book with <span class="purple">Library</span></h2>
-          <button class="btn">Browse Books</button>
+         <a href="#features"><button class="btn">Browse Books</button></a>
         </div>
         
           <figure class="header__img--wrapper">

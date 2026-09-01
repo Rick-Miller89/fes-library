@@ -91,6 +91,7 @@ li {
   text-align: center;
   border: none;
   color: #7342d6;
+  display: none;
 }
 
 .menu__backdrop {
@@ -101,14 +102,22 @@ li {
   right: 0;
   bottom: 0;
   z-index: 100;
-  display: flex;
+  display: flex; 
   justify-content: center;
   align-items: center;
-  display: none;
+  transition: all 300ms ease;
+  opacity: 0;
+  visibility: hidden;
 }
 
 .menu--open .menu__backdrop {
-  display: flex;
+  visibility: visible;
+  opacity: 1;
+}
+
+.menu__open {
+  max-height: 100vh;
+  overflow-y: hidden;
 }
 
 .menu__links {
@@ -223,7 +232,7 @@ HIGHLIGHTS
 
 #highlights:after,
 #highlights:before {
-  background: url('assets e-commerce/E-commerce Resources/assets/wave.svg');
+  background: url('assets-ecommerce/ecommerce-resources/assets/wave.svg');
   content: "";
   position: absolute;
   width: 101vw;
@@ -260,7 +269,6 @@ HIGHLIGHTS
   padding: 0 24px;
   width: calc(100% / 3);
   display: flex;
-  justify-content: center;
   flex-direction: column;
   align-items: center;
 }
@@ -286,6 +294,7 @@ HIGHLIGHTS
 .highlight__subtitle {
   font-size: 20px;
   margin-bottom: 16px;
+  text-align: center;
 }
 
 /* 
@@ -407,6 +416,10 @@ footer {
   }
 }
 
+.btn__menu {
+  display: none;
+}
+
 /* SMALL PHONES, TABLETS, LARGE SMARTPHONES */
 @media (max-width: 768px) {
   .header__description {
@@ -443,6 +456,7 @@ footer {
 
   .highlight {
     width: 100%;
+    margin-bottom: 24px;
   }
 
   .highlight:not(:last-child) {
